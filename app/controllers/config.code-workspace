@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../config"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../lib"
+		},
+		{
+			"path": "../models"
+		},
+		{
+			"path": "../views"
+		}
+	]
+}
