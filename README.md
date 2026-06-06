@@ -21,3 +21,8 @@ El sistema fue desarrollado utilizando el patrón de arquitectura MVC, lo que pe
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/jhon29bcastillo-cell/sistemas-citas
+##  Capturas del sistema
+
+<img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/956911fb-c886-4e3f-8fa7-deb942e35334" />
+
+<img width="1600" height="927" alt="image" src="https://github.com/user-attachments/assets/412293b2-dcd7-48a5-9b08-4d9a26841de6" />
